@@ -1,0 +1,25 @@
+* {
+  box-sizing: border-box;
+}
+.eCard {
+  transition: all 0.3s !important;
+}
+.eCard:hover {
+  padding: 7px 0;
+  box-shadow: 0 7px 7px rgba(0, 0, 0, 0.4);
+}
+
+@media screen and (max-width: 480px) {
+  .mainTxt {
+    font-size: 3.25rem !important;
+  }
+  .box h5 {
+    font-size: 1.25rem;
+  }
+  .box h6 {
+    font-size: 0.75rem;
+  }
+  #ice svg {
+    font-size: 0.8rem !important;
+  }
+}
